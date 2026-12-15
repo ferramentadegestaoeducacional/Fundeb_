@@ -4,4 +4,4 @@
    (Implantar › Gerenciar implantações › "App da Web"), o que termina em /exec.
    Exemplo: https://script.google.com/macros/s/AKfycb.../exec
 ============================================================ */
-window.FUNDEB_URL = 'https://script.google.com/macros/s/AKfycbxorlP6fdz4Bkmft2ZoaxJt_Ibw3I9LkJQ0rrl0VAQpQU8GBV4c4rs563IYUr4D_UpE/exec';
+window.FUNDEB_URL = 'https://script.google.com/macros/s/AKfycbwL2b8LWx_ZzxF0JPQlBAXqFmTvn6X_wvtBOZyrPdmkzsVw-bz_AvZdoczTF3QmZCtv/exec';

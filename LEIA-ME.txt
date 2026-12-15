@@ -1,0 +1,44 @@
+ATALHO DO FUNDEB PARA A TELA INICIAL DO CELULAR
+================================================
+
+O que é: uma página bem simples, hospedada de graça, que abre o seu sistema (Apps Script)
+em tela cheia e entrega ao celular o ícone e o nome "FUNDEB". Quem adiciona ESTA página à
+tela inicial fica com o ícone do FUNDEB, como um aplicativo.
+
+PASSO 1 — Endereço do seu sistema (JÁ PREENCHIDO neste pacote)
+  Se um dia a implantação mudar, é só editar o config.js.
+  Abra o arquivo config.js e troque COLE_AQUI_O_ENDERECO_EXEC pelo endereço da implantação
+  (Apps Script › Implantar › Gerenciar implantações). Ele termina em /exec.
+  Não apague as aspas.
+
+PASSO 2 — Publicar de graça (escolha UMA das opções)
+
+  Opção A — GitHub Pages (recomendado)
+   1. Crie uma conta em github.com (grátis) e clique em New repository.
+      Nome sugerido: fundeb   ·   marque Public   ·   Create repository.
+   2. Clique em "uploading an existing file" e envie TODOS os arquivos desta pasta
+      (index.html, config.js, manifest.webmanifest, sw.js e as imagens .png).
+      Clique em Commit changes.
+   3. Vá em Settings › Pages. Em "Branch" escolha main e a pasta /(root). Clique em Save.
+   4. Em 1 a 2 minutos o endereço aparece no alto da tela:
+         https://SEU-USUARIO.github.io/fundeb/
+      Esse é o endereço que você divulga (WhatsApp, QR Code, site).
+
+  Opção B — Netlify (ainda mais rápido)
+   1. Acesse app.netlify.com/drop (precisa de uma conta grátis).
+   2. Arraste a PASTA inteira para a página. O endereço sai na hora (pode renomear em
+      Site settings › Change site name).
+
+PASSO 3 — Adicionar à tela inicial (cada usuário faz uma vez)
+  iPhone (Safari): abrir o endereço › botão Compartilhar › "Adicionar à Tela de Início".
+  Android (Chrome): abrir o endereço › menu ⋮ › "Instalar aplicativo" ou "Adicionar à tela inicial".
+
+DICAS
+  • Divulgue o endereço desta página (github.io ou netlify.app) em vez do /exec.
+    O /exec continua funcionando, mas ele não leva o ícone para a tela inicial.
+  • Para trocar o ícone no futuro, substitua os arquivos icon-*.png mantendo os mesmos nomes.
+  • Se alterar a implantação do Apps Script e o endereço /exec mudar, edite só o config.js.
+  • No botão "Compartilhar acesso" do sistema, o campo do link pode receber o endereço desta
+    página: o QR Code e a mensagem do WhatsApp passam a apontar para ela.
+  • Se a tela do sistema não aparecer (fica branca), confira a implantação: "Executar como: Eu"
+    e "Quem pode acessar: Qualquer pessoa".
